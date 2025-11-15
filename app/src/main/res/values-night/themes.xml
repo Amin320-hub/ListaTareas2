@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ListaTareas" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:colorBackground">@color/rojo_apagado_fondo</item>
+
+    </style>
+
+    <style name="Theme.ListaTareas" parent="Base.Theme.ListaTareas" />
+</resources>
